@@ -1,0 +1,27 @@
+Realistic Atlas Map of San Andreas v1.1 — original art by Lirenti / dream Modifications. iOS format conversion and compatibility packaging only by Niven VN. Original source: https://www.lcpdfr.com/downloads/gta5mods/datafile/30735-realistic-atlas-map-of-san-andreas-fullmap-and-minimap/
+
+Original author README:
+Realistic Atlas Map by Lirenti
+==================================================
+Thank you for downloading!
+==================================================
+Please message me if you found any mistakes
+
+Terms of Use:
+I accept no responsibility for any damage caused to your PC, game, or anything else.
+Do not display this file on other sites as your own.
+
+Installation:
+1) Copy x64b.rpf, x64e.rpf and common.rpf to your mods folder
+   Using OpenIV:
+2) Drag and drop all minimap_sea_ and minimap_ to mods/x64b.rpf/data/cdimages/scaleform_generic.rpf/
+3) Drag and drop mapzoomdata.meta to common.rpf/data/ui/
+4) Drag and drop minimap.rpf to x64e.rpf/levels/gta5/
+5) Drag and drop scripts folder to GTA 5 main directory
+6) Enjoy!
+
+REQUESTING:https://www.gta5-mods.com/tools/scripthookv-net
+       	   http://www.dev-c.com/gtav/scripthookv/
+HIGHLY RECOMMENDED: https://www.gta5-mods.com/scripts/singleplay-reveal-map
+
+My discord for any questions: dream#3780

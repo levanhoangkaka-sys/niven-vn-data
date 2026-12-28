@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "id": "niven-atlas-ios-stock",
+  "version": 1,
+  "kind": "optional-visual-overlay",
+  "source_attribution": "Realistic Atlas Map of San Andreas v1.1 by Lirenti / dream Modifications",
+  "author_page": "https://www.lcpdfr.com/downloads/gta5mods/datafile/30735-realistic-atlas-map-of-san-andreas-fullmap-and-minimap/",
+  "total_bytes": 3385089,
+  "files": [
+    {
+      "path": "atlas/v1/stock/x64b/minimap_0_0.ytd",
+      "bytes": 49089,
+      "sha256": "6d792753d90ea892a87b49cfc246e9c53ec4e0b25b70a1ca8d2b77b385b21ced",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_0_1.ytd",
+      "bytes": 61846,
+      "sha256": "7bca2ed57eaab98c22ee1dc0c187aa496b42c8d169524c8412af48da6f1fcc3a",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_1_0.ytd",
+      "bytes": 89254,
+      "sha256": "16dc87aab48320d3333981c2e037b0fd1f553261ab7ff4f44980af52f7cfda2c",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_1_1.ytd",
+      "bytes": 80244,
+      "sha256": "b3c5a57ab9ab33f4ca0f7b115bad8a3237580c526f726465f79515f5a59d7f15",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_2_0.ytd",
+      "bytes": 47582,
+      "sha256": "a4e8123c97e6946ec854e764b898d311b80c7cdad541e03e765f9b76f6e16c2c",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_2_1.ytd",
+      "bytes": 55012,
+      "sha256": "7fd2f2c03a1a6595b19cf51e02f08fe270e72bbd4f926ad33fdc6a6f6547011a",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_sea_0_0.ytd",
+      "bytes": 175108,
+      "sha256": "0c7c2c452562ffdc333c9997debf9cceadf0eb2c04574785078826246ac1a09b",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_sea_0_1.ytd",
+      "bytes": 206750,
+      "sha256": "82b5db309d048aec684758b2777dbdd90175003f8e17c3740fb06a53380cfef7",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_sea_1_0.ytd",
+      "bytes": 300091,
+      "sha256": "b5883de493b6a7f1658be3e50cb123207c7d18931f0e963a5528668fa32c13d7",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_sea_1_1.ytd",
+      "bytes": 268165,
+      "sha256": "22bf27403a9f0cf8a7654a6334bdf7076886146630ebd893cbf833d288e87d29",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_sea_2_0.ytd",
+      "bytes": 172425,
+      "sha256": "afa6a031d9eaecc3a3b896503917f7cfe385d7926d2789bf792a603de6041d50",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/x64b/minimap_sea_2_1.ytd",
+      "bytes": 186977,
+      "sha256": "12e52e4a74f7b3a3985f5f99a35a50396b358c04ebd23626786589ce76ba0e5e",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_0_0.ytd",
+      "bytes": 49090,
+      "sha256": "89d0d80c072c433b2ab56ce9d1115f21ef82ab058787dcd7dcef3c7812809b62",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_0_1.ytd",
+      "bytes": 61847,
+      "sha256": "fb6f5daf449959fdf21602ef675a96c016cd0fc823e68f5b19ef30478530d345",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_1_0.ytd",
+      "bytes": 89254,
+      "sha256": "8d6c6cde90e0470bfe90bc8e1c3738c15040c82902315fd588bae29e335df022",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_1_1.ytd",
+      "bytes": 80244,
+      "sha256": "613aac3d3c03f9f669ffa24e872aef5d1aff50b2170aec71e69ed924c2e0940f",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_2_0.ytd",
+      "bytes": 47582,
+      "sha256": "91d40153521f708bc48bdef3b901ed6975cff71062e056fe61c8a79db4dcd2c3",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_2_1.ytd",
+      "bytes": 55013,
+      "sha256": "7ba92ed45d665474e86c3d5a2edcb9643faa4296acf5747b90b25a1a33710d14",
+      "format": "EDX1",
+      "dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_sea_0_0.ytd",
+      "bytes": 175108,
+      "sha256": "f514c08a48866b0b315ed88b9727773064837c41f6c5762f03199b807d9edbee",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_sea_0_1.ytd",
+      "bytes": 206750,
+      "sha256": "a7cb6a5f093ca81e738db42890d0d971cf823e5985bfb22edb803196868d7d9d",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_sea_1_0.ytd",
+      "bytes": 300091,
+      "sha256": "dda27cbd328b2793dc29c0ba8c3191a9550414214f5bb1a25c1bc407b72b51ba",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_sea_1_1.ytd",
+      "bytes": 268165,
+      "sha256": "bcc803dc94f6771334e913927b0b3c7c998a42ecf73baad14b3abd6e0c2c40dc",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_sea_2_0.ytd",
+      "bytes": 172424,
+      "sha256": "5520cef2ec7b2475e861fe09cf1f8199bc1f0ec7847e1aaa52a22407ef7167bb",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "atlas/v1/stock/update/minimap_sea_2_1.ytd",
+      "bytes": 186978,
+      "sha256": "07b293bc3b65db237233bf62f1597967e44a3df392b74c943a24a2b170c8d633",
+      "format": "EDX5",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "device_verified": false
+}
